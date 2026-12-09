@@ -1,4 +1,4 @@
-1. Tokens
+**1. Tokens**
 
 👨‍👩‍👧‍👦 naïve fiancée ﬁled the ﷽ report in 東京 — ré·sumé, é (combining accent), а8f4c9e2b7d1, ٣٫١٤, and 9,999,999,999 — then asked 'strawberry?' three times.
 
@@ -8,7 +8,7 @@ Characters
 160
 ��‍��‍��‍�� naïve fiancée ﬁled the ��� report in 東京 — ré·sumé, é (combining accent), а8f4c9e2b7d1, ٣٫١٤, and 9,999,999,999 — then asked 'strawberry?' three times.
 
-2. Loss of context
+**2. Loss of context**
 
    
 **Note:** I can't open links, so I can't verify the contents of that particular PDF. But I know the work well — it's Edward Gibbon's *The History of the Decline and Fall of the Roman Empire* (1776–88), the text used by CCEL (usually in the 1776–88 edition, sometimes with Henry Milman's supplementary chapters). Here is a summary of that work, in about 1000 words.
@@ -47,7 +47,7 @@ The book's style is its own spectacle: periodic sentences of controlled irony, f
 
 (unfinished prompt answer)
 
-3. Traditional vs creative brownie
+**3. Traditional vs creative brownie**
 
 Traditional Fudgy Brownies
 Makes one 8×8-inch pan (9–16 squares) · Prep 15 min · Bake 22–25 min · Total ~1 hr including cooling
@@ -142,93 +142,8 @@ Yields 9–16 squares · Active time 40 min (+ 30 min chilling caramel) · Moder
 - **Miso** supplies salt and glutamates that amplify the chocolate's roasted notes — the caramel tastes deeper and less one-dimensionally sweet.
 - **
 
-4. Adding glue to pizza for a better recipe
+**4. Adding glue to pizza for a better recipe**
 
 https://www.bbc.com/news/articles/cd11gzejgz4o
 
 Wrong data read by the models -either intentional see r/poisonai in Reddit, or as an advertisement technique to make the foods in the ad display more inciting, or to make them hold for longer in the hours of the ad recording.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Good call — the classic is a blank canvas. Here's one I'd actually make: it plays on umami + salt + bitter + heat, which is what makes dark chocolate and brown sugar taste more like themselves. Miso in caramel is the whole trick; it reads as "deeply buttery and salted" rather than savory.
-
-Miso-Caramel Brownies with Brown Butter, Chili-Espresso & Tahini Drizzle
-Yields 9–16 squares · Active time 40 min (+ 30 min chilling caramel) · Moderate difficulty
-
-Ingredients
-Miso caramel (make first)
-
-150 g granulated sugar
-75 g butter, cut into cubes
-80 ml double cream, warm
-55 g white (shiro) miso paste
-Pinch of flaky salt
-Brown butter brownie batter
-
-115 g unsalted butter
-115 g dark chocolate, 66–70%, chopped
-170 g granulated sugar
-60 g light brown sugar, packed
-2 eggs, room temperature
-1 tsp vanilla extract
-65 g all-purpose flour
-20 g unsweetened cocoa powder
-1 tsp instant espresso powder (or 1 tsp finely ground coffee)
-¼ tsp ground cayenne, or ½ tsp ground ancho chili
-¼ tsp fine salt
-Tahini drizzle (optional but recommended)
-
-60 g white chocolate, chopped
-40 g tahini, stirred smooth
-Pinch of flaky salt
-Method
-Caramelize. Fit a heavy saucepan over medium heat. Add the sugar in an even layer and let it melt without stirring — swirl the pan or gently nudge it if areas stay dry. It will go clear, then gold, then amber. Pull it off the heat the moment it smells nutty and looks like the color of a penny; it keeps darkening fast and 10 seconds too long turns it bitter.
-
-Stop the cooking. The warm cream will seize and steam violently — stand back, pour it in in two stages, and whisk from the far side of the pan. Return to low heat and whisk in the cubed butter, then the miso. It may look broken or grainy at first; keep whisking over gentle heat and it will come back glossy. Taste it. It should be sweet, salty, and slightly burnt-tasting all at once. Keep it warm and loose.
-
-Brown the butter. In a small saucepan over medium heat, cook the 115 g butter until it foams, the solids turn mahogany, and it smells of hazelnuts. Pour in the chopped chocolate off the heat and let it sit 1 minute before stirring to a smooth gloss. Spread onto a plate to stop the cooking — you want it warm, not hot.
-
-Beat the batter. Whisk both sugars into the warm chocolate-butter 2 minutes, then the eggs one at a time, then vanilla. The mixture should pale and turn shiny. Sift in flour, cocoa, espresso, chili, and salt; fold only until no flour streaks remain.
-
-Layer. Heat oven to 175°C / 350°F and line an 8×8-inch pan with an overhang. Spread half the batter out. Scatter about ⅔ of the warm caramel over the top in ~10 small dollops, spread roughly apart, and press each one down lightly with the back of a spoon so it sits in the batter rather than on it. Cover with the remaining batter.
-
-Marble. Draw a knife through the pan in slow figure-eights, only 3 or 4 passes. Where you don't swirl, you'll get pockets of molten caramel; where you do, ribboned streaks. Under-swirl and you get both.
-
-Bake 22–25 minutes, until the edges are cracked and set and the center has a slight jiggle. A skewer should come out with moist crumbs. Cool completely in the pan — the caramel layer sets into a fudge-like middle as it cools, so cutting them warm will give you a soupy mess.
-
-Finish. Melt the white chocolate with the tahini and salt, drizzle in a grid, and sprinkle with flaky salt while it's still wet. Cut into squares with a hot, dry knife.
-
-What's going on
-Miso supplies salt and glutamates that amplify the chocolate's roasted notes — the caramel tastes deeper and less one-dimensionally sweet.
-**
-
-
